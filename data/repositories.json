@@ -73,7 +73,6 @@
     "https://github.com/italia/spid-cie-oidc-aspnetcore": "spid",
     "https://github.com/italia/spid-cie-oidc-php": "spid",
     "https://github.com/italia/design-comuni-wordpress-theme": "design",
-    "https://github.com/italia/design-comuni-drupal-theme": "design",
     "https://github.com/italia/developers-tech-blog-theme": "",
     "https://github.com/italia/developers-italia-api": "",
     "https://github.com/italia/validator-handler": "",
@@ -236,5 +235,15 @@
     "https://github.com/teamdigitale/catalogo4padigitale": "",
     "https://github.com/italia/eid-wallet-it-attestations-registry-browser": "",
     "https://github.com/italia/publiccode-parser-orb": "",
-    "https://github.com/italia/italia-tailwind-ui": ""
+    "https://github.com/italia/italia-tailwind-ui": "",
+    "https://github.com/italia/strategia-cloud-italia-docs": "",
+    "https://github.com/italia/eid-wallet-it-iso-verifier": "",
+    "https://github.com/italia/developers-italia-payloadcms": "",
+    "https://github.com/italia/eid-wallet-it-l2plus": "",
+    "https://github.com/italia/pa-webinar-workshop": "",
+    "https://github.com/italia/developers-italia-software-catalog": "",
+    "https://github.com/italia/design-it-wallet-ux-resources": "",
+    "https://github.com/italia/publiccode.yml": "",
+    "https://github.com/italia/docs-italia-platform": "",
+    "https://github.com/italia/linee-guida-contenuti-pa-digitale-2026": ""
 }

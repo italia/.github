@@ -41,13 +41,6 @@
 
 
 
-- [api-openapi-samples](https://github.com/teamdigitale/api-openapi-samples)
-  <img align="right" src="https://img.shields.io/github/stars/teamdigitale/api-openapi-samples?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/teamdigitale/api-openapi-samples" alt="GitHub issues">\
-  OpenAPI Samples for the API Ecosystem project.
-
-
-
 - [anpr-opendata](https://github.com/italia/anpr-opendata)
   <img align="right" src="https://img.shields.io/github/stars/italia/anpr-opendata?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/anpr-opendata" alt="GitHub issues">\
@@ -108,13 +101,6 @@
 
 
 
-- [spid-sp-access-button](https://github.com/italia/spid-sp-access-button)
-  <img align="right" src="https://img.shields.io/github/stars/italia/spid-sp-access-button?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/spid-sp-access-button" alt="GitHub issues">\
-  Bottone di scelta dell'Identity Provider per l'accesso ai servizi dei Service Provider
-
-
-
 - [spid-aspnetcore](https://github.com/italia/spid-aspnetcore)
   <img align="right" src="https://img.shields.io/github/stars/italia/spid-aspnetcore?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/spid-aspnetcore" alt="GitHub issues">\
@@ -157,13 +143,6 @@
 
 
 
-- [spid-graphics](https://github.com/italia/spid-graphics)
-  <img align="right" src="https://img.shields.io/github/stars/italia/spid-graphics?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/spid-graphics" alt="GitHub issues">\
-  Icone, loghi e grafiche SPID
-
-
-
 - [spid-cie-oidc-docs](https://github.com/italia/spid-cie-oidc-docs)
   <img align="right" src="https://img.shields.io/github/stars/italia/spid-cie-oidc-docs?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/spid-cie-oidc-docs" alt="GitHub issues">\
@@ -199,7 +178,7 @@
 - [pdnd-metadata-dotnet](https://github.com/italia/pdnd-metadata-dotnet)
   <img align="right" src="https://img.shields.io/github/stars/italia/pdnd-metadata-dotnet?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/pdnd-metadata-dotnet" alt="GitHub issues">\
-  .NET middleware that extracts and normalizes PDND request metadata into a canonical, versioned key vocabulary. Extraction only: it verifies nothing and rejects nothing.
+  Middleware .NET per estrarre e normalizzare i metadati delle richieste PDND (voucher, DPoP, tracking evidence, firma ModI) in chiavi canoniche e versionate.
 
 
 
@@ -211,13 +190,6 @@
   <img align="right" src="https://img.shields.io/github/stars/italia/bootstrap-italia?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/bootstrap-italia" alt="GitHub issues">\
   Bootstrap Italia è un tema basato su Bootstrap 5 conforme alle "Linee guida di design per i siti internet e i servizi digitali della Pubblica Amministrazione"
-
-
-
-- [design-ui-kit](https://github.com/italia/design-ui-kit)
-  <img align="right" src="https://img.shields.io/github/stars/italia/design-ui-kit?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/design-ui-kit" alt="GitHub issues">\
-  UI Kit Italia è la risorsa del design system .italia per costruire e prototipare siti internet e servizi digitali della Pubblica Amministrazione
 
 
 
@@ -263,17 +235,17 @@
 
 
 
-- [design-comuni-pagine-statiche](https://github.com/italia/design-comuni-pagine-statiche)
-  <img align="right" src="https://img.shields.io/github/stars/italia/design-comuni-pagine-statiche?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/design-comuni-pagine-statiche" alt="GitHub issues">\
-  Le pagine statiche che compongono il modello di sito web per i comuni
-
-
-
 - [bootstrap-italia-playground](https://github.com/italia/bootstrap-italia-playground)
   <img align="right" src="https://img.shields.io/github/stars/italia/bootstrap-italia-playground?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/bootstrap-italia-playground" alt="GitHub issues">\
   Bootstrap Italia Playground
+
+
+
+- [design-comuni-pagine-statiche](https://github.com/italia/design-comuni-pagine-statiche)
+  <img align="right" src="https://img.shields.io/github/stars/italia/design-comuni-pagine-statiche?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/issues/italia/design-comuni-pagine-statiche" alt="GitHub issues">\
+  Le pagine statiche che compongono il modello di sito web per i comuni
 
 
 
@@ -333,16 +305,6 @@
 
 
 
-<details>
-    <summary>Other repositories for Design</summary>
-
-- [design-react-kit-playground](https://github.com/italia/design-react-kit-playground)
-  <img align="right" src="https://img.shields.io/github/stars/italia/design-react-kit-playground?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/design-react-kit-playground" alt="GitHub issues">\
-  Design React Kit Playground
-
-
-
 - [design-italia-astro-starterkit](https://github.com/italia/design-italia-astro-starterkit)
   <img align="right" src="https://img.shields.io/github/stars/italia/design-italia-astro-starterkit?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/design-italia-astro-starterkit" alt="GitHub issues">\
@@ -350,17 +312,20 @@
 
 
 
-- [design-scuole-docs](https://github.com/italia/design-scuole-docs)
-  <img align="right" src="https://img.shields.io/github/stars/italia/design-scuole-docs?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/design-scuole-docs" alt="GitHub issues">\
-  Documentazione del progetto di design dei siti web delle scuole
-
-
-
 - [design-italia-nextjs-starterkit](https://github.com/italia/design-italia-nextjs-starterkit)
   <img align="right" src="https://img.shields.io/github/stars/italia/design-italia-nextjs-starterkit?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/design-italia-nextjs-starterkit" alt="GitHub issues">\
   Starter kit for NextJS project using Design React Kit
+
+
+
+<details>
+    <summary>Other repositories for Design</summary>
+
+- [design-scuole-docs](https://github.com/italia/design-scuole-docs)
+  <img align="right" src="https://img.shields.io/github/stars/italia/design-scuole-docs?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/issues/italia/design-scuole-docs" alt="GitHub issues">\
+  Documentazione del progetto di design dei siti web delle scuole
 
 
 
@@ -389,6 +354,13 @@
   <img align="right" src="https://img.shields.io/github/stars/italia/design-jekyll-devkit-theme?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/design-jekyll-devkit-theme" alt="GitHub issues">\
   Jekyll theme skeleton theme using Dev Kit Italia web components (beta)
+
+
+
+- [design-ui-kit-template](https://github.com/italia/design-ui-kit-template)
+  <img align="right" src="https://img.shields.io/github/stars/italia/design-ui-kit-template?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/issues/italia/design-ui-kit-template" alt="GitHub issues">\
+  Template for Design UI kit
 
 
 
@@ -444,13 +416,6 @@
 
 
 
-- [pianotriennale-ict.italia.it](https://github.com/italia/pianotriennale-ict.italia.it)
-  <img align="right" src="https://img.shields.io/github/stars/italia/pianotriennale-ict.italia.it?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/pianotriennale-ict.italia.it" alt="GitHub issues">\
-  Sito Piano Triennale ICT
-
-
-
 - [come-partecipo.italia.it](https://github.com/italia/come-partecipo.italia.it)
   <img align="right" src="https://img.shields.io/github/stars/italia/come-partecipo.italia.it?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/come-partecipo.italia.it" alt="GitHub issues">\
@@ -472,23 +437,9 @@
 
 
 
-- [anagrafenazionale.interno.it-site](https://github.com/teamdigitale/anagrafenazionale.interno.it-site)
-  <img align="right" src="https://img.shields.io/github/stars/teamdigitale/anagrafenazionale.interno.it-site?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/teamdigitale/anagrafenazionale.interno.it-site" alt="GitHub issues">\
-  anagrafenazionale.interno.it 
-
-
-
 - [monitoraggio.repubblicadigitale.gov.it](https://github.com/teamdigitale/monitoraggio.repubblicadigitale.gov.it)
   <img align="right" src="https://img.shields.io/github/stars/teamdigitale/monitoraggio.repubblicadigitale.gov.it?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/teamdigitale/monitoraggio.repubblicadigitale.gov.it" alt="GitHub issues">\
-  
-
-
-
-- [cloud-italia-website](https://github.com/italia/cloud-italia-website)
-  <img align="right" src="https://img.shields.io/github/stars/italia/cloud-italia-website?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/cloud-italia-website" alt="GitHub issues">\
   
 
 
@@ -497,6 +448,13 @@
   <img align="right" src="https://img.shields.io/github/stars/italia/padigitale2026.gov.it?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/padigitale2026.gov.it" alt="GitHub issues">\
   Progetto Pubblica Amministrazione digitale 2026
+
+
+
+- [cloud-italia-website](https://github.com/italia/cloud-italia-website)
+  <img align="right" src="https://img.shields.io/github/stars/italia/cloud-italia-website?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/issues/italia/cloud-italia-website" alt="GitHub issues">\
+  
 
 
 
@@ -522,13 +480,6 @@
 
 
 
-- [publiccode-editor](https://github.com/italia/publiccode-editor)
-  <img align="right" src="https://img.shields.io/github/stars/italia/publiccode-editor?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/publiccode-editor" alt="GitHub issues">\
-  A web editor to create and edit publiccode.yml files
-
-
-
 - [publiccode-crawler](https://github.com/italia/publiccode-crawler)
   <img align="right" src="https://img.shields.io/github/stars/italia/publiccode-crawler?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/publiccode-crawler" alt="GitHub issues">\
@@ -536,10 +487,17 @@
 
 
 
+- [publiccode-editor](https://github.com/italia/publiccode-editor)
+  <img align="right" src="https://img.shields.io/github/stars/italia/publiccode-editor?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/issues/italia/publiccode-editor" alt="GitHub issues">\
+  A web editor to create and edit publiccode.yml files
+
+
+
 - [publiccode-parser-go](https://github.com/italia/publiccode-parser-go)
   <img align="right" src="https://img.shields.io/github/stars/italia/publiccode-parser-go?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/publiccode-parser-go" alt="GitHub issues">\
-  publiccode.yml parser library and validator in Go
+  :warning: No longer maintained. Development continues at https://github.com/publiccodeyml/libpubliccode
 
 
 
@@ -553,7 +511,7 @@
 - [publiccode-validator-api](https://github.com/italia/publiccode-validator-api)
   <img align="right" src="https://img.shields.io/github/stars/italia/publiccode-validator-api?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/publiccode-validator-api" alt="GitHub issues">\
-  publiccode.yml RESTful validator API
+  :warning: No longer maintained. Development continues at https://github.com/publiccodeyml/publiccode-validator-api
 
 
 
@@ -589,10 +547,10 @@
 
 
 
-- [pianotriennale-ict-doc](https://github.com/italia/pianotriennale-ict-doc)
-  <img align="right" src="https://img.shields.io/github/stars/italia/pianotriennale-ict-doc?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/pianotriennale-ict-doc" alt="GitHub issues">\
-  Documento Piano Triennale ICT
+- [docs-italia-theme](https://github.com/italia/docs-italia-theme)
+  <img align="right" src="https://img.shields.io/github/stars/italia/docs-italia-theme?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/issues/italia/docs-italia-theme" alt="GitHub issues">\
+  Tema per i documenti pubblicati su Docs Italia
 
 
 
@@ -642,13 +600,6 @@
 
 
 
-- [slack.developers.italia.it](https://github.com/italia/slack.developers.italia.it)
-  <img align="right" src="https://img.shields.io/github/stars/italia/slack.developers.italia.it?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/slack.developers.italia.it" alt="GitHub issues">\
-  Redirect to Slack invite
-
-
-
 - [italia-conf](https://github.com/italia/italia-conf)
   <img align="right" src="https://img.shields.io/github/stars/italia/italia-conf?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/italia-conf" alt="GitHub issues">\
@@ -656,10 +607,24 @@
 
 
 
+- [slack.developers.italia.it](https://github.com/italia/slack.developers.italia.it)
+  <img align="right" src="https://img.shields.io/github/stars/italia/slack.developers.italia.it?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/issues/italia/slack.developers.italia.it" alt="GitHub issues">\
+  Redirect to Slack invite
+
+
+
 - [httpclient-lib-go](https://github.com/italia/httpclient-lib-go)
   <img align="right" src="https://img.shields.io/github/stars/italia/httpclient-lib-go?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/httpclient-lib-go" alt="GitHub issues">\
   Libreria comune in Go per crawler, publiccode-parser-go e publiccode-validator.
+
+
+
+- [matrix.developers.italia.it](https://github.com/teamdigitale/matrix.developers.italia.it)
+  <img align="right" src="https://img.shields.io/github/stars/teamdigitale/matrix.developers.italia.it?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
+  <img align="right" src="https://img.shields.io/github/issues/teamdigitale/matrix.developers.italia.it" alt="GitHub issues">\
+  Configuration for deploying a Matrix chat server on matrix.developers.italia.it.
 
 
 
