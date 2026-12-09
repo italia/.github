@@ -312,13 +312,6 @@
 
 
 
-- [design-comuni-drupal-theme](https://github.com/italia/design-comuni-drupal-theme)
-  <img align="right" src="https://img.shields.io/github/stars/italia/design-comuni-drupal-theme?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
-  <img align="right" src="https://img.shields.io/github/issues/italia/design-comuni-drupal-theme" alt="GitHub issues">\
-  Tema Drupal per i siti dei comuni italiani
-
-
-
 - [manuale-operativo-design-docs](https://github.com/italia/manuale-operativo-design-docs)
   <img align="right" src="https://img.shields.io/github/stars/italia/manuale-operativo-design-docs?label=%E2%AD%90%EF%B8%8F&logo=github" alt="GitHub stars">
   <img align="right" src="https://img.shields.io/github/issues/italia/manuale-operativo-design-docs" alt="GitHub issues">\
